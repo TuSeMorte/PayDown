@@ -1,0 +1,42 @@
+﻿<div class="mt-5 border border-1 p-4">
+    @if (Payments.Count > 0) {
+        <h2 class="mb-4">Payment Schedule</h2>
+        <div class="table-responsive">
+            <table class="table table-striped table-hover">
+                <thead>
+                    <tr>
+                        <th>Month</th>
+                        <th>Payment</th>
+                        <th>Principle</th>
+                        <th>Interest</th>
+                        <th>Total Interest</th>
+                        <th>Balance</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach(var payment in Payments)
+                    {
+                        <tr>
+                            <td>@payment.Month</td>
+                            <td>@payment.Payment.ToString("C")</td>
+                            <td>@payment.MonthlyPrinciple.ToString("C")</td>
+                            <td>@payment.MonthlyInterest.ToString("C")</td>
+                            <td>@payment.TotalInterest.ToString("C")</td>
+                            <td>@payment.Balance.ToString("C")</td>
+                        </tr>
+                    }
+                    
+                    </tbody>
+        </table>
+        </div>
+    } else
+    {
+        <p>No payment to display. Enter some values and press calculate to see the payment </p>
+    }
+
+</div>
+
+@code {
+    [Parameter, EditorRequired]
+    public List<LoanPayment> Payments { get; set; } = new();
+}

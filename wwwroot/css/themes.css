@@ -1,0 +1,416 @@
+﻿:root {
+    --jj-theme-core: var(--jj-code-magic-core);
+    /* app background */
+    --jj-theme-100: var(--jj-code-magic-100);
+    /* subtle background */
+    --jj-theme-150: var(--jj-code-magic-150);
+    /* UI element background */
+    --jj-theme-200: var(--jj-code-magic-200);
+    /* hovered UI background */
+    --jj-theme-300: var(--jj-code-magic-300);
+    /* active UI */
+    --jj-theme-400: var(--jj-code-magic-400);
+    /* selected UI */
+    --jj-theme-500: var(--jj-code-magic-500);
+    /* subtle borders and spearators */
+    --jj-theme-600: var(--jj-code-magic-600);
+    /* element border / focus rings */
+    --jj-theme-700: var(--jj-code-magic-700);
+    /* hovered border  */
+    --jj-theme-800: var(--jj-code-magic-800);
+    /* hovered dark backgrounds */
+    --jj-theme-850: var(--jj-code-magic-850);
+    /* dark backgrounds */
+    --jj-theme-900: var(--jj-code-magic-900);
+   
+    /* #region code-magic */
+    --jj-code-magic-core: #f2c864; /* yellow accent */
+    --jj-code-magic-100: hsl(192, 77%, 79%); /* turqoise */
+    --jj-code-magic-150: hsl(192, 77%, 74%);
+    --jj-code-magic-200: #87bbd7;
+    --jj-code-magic-300: hsl(192, 77%, 69%);
+    --jj-code-magic-400: #f2c864;
+    --jj-code-magic-500: hsl(192, 77%, 49%);
+    --jj-code-magic-600: hsl(192, 77%, 39%);
+    --jj-code-magic-700: hsl(192, 77%, 29%);
+    --jj-code-magic-800: hsl(192, 77%, 19%);
+    --jj-code-magic-850: hsl(192, 77%, 15%);
+    --jj-code-magic-900: hsl(192, 77%, 9%);
+    /* #endregion code-magic */
+    /* #region blue */
+    --jj-blue-core: hsl(216, 98%, 52%);
+    --jj-blue-100: hsl(216, 50%, 91%);
+    --jj-blue-150: hsl(216, 50%, 86%);
+    --jj-blue-200: hsl(216, 50%, 81%);
+    --jj-blue-300: hsl(216, 50%, 71%);
+    --jj-blue-400: hsl(216, 50%, 61%);
+    --jj-blue-500: hsl(216, 50%, 51%);
+    --jj-blue-600: hsl(216, 50%, 41%);
+    --jj-blue-700: hsl(216, 50%, 31%);
+    --jj-blue-800: hsl(216, 50%, 21%);
+    --jj-blue-850: hsl(216, 50%, 16%);
+    --jj-blue-900: hsl(216, 50%, 11%);
+    /* #endregion blue */
+    /* #region indigo */
+    --jj-indigo-core: #6610f2;
+    --jj-indigo-100: hsl(263, 88%, 90%);
+    --jj-indigo-150: hsl(263, 88%, 85%);
+    --jj-indigo-200: hsl(263, 88%, 80%);
+    --jj-indigo-300: hsl(263, 88%, 70%);
+    --jj-indigo-400: hsl(263, 88%, 60%);
+    --jj-indigo-500: hsl(263, 88%, 50%);
+    --jj-indigo-600: hsl(263, 88%, 40%);
+    --jj-indigo-700: hsl(263, 88%, 30%);
+    --jj-indigo-800: hsl(263, 88%, 20%);
+    --jj-indigo-850: hsl(263, 88%, 15%);
+    --jj-indigo-900: hsl(263, 88%, 10%);
+    /* #endregion indigo */
+    /* #region purple */
+    --jj-purple-core: #6f42c1;
+    --jj-purple-100: hsl(261, 52%, 90%);
+    --jj-purple-150: hsl(261, 52%, 85%);
+    --jj-purple-200: hsl(261, 52%, 80%);
+    --jj-purple-300: hsl(261, 52%, 70%);
+    --jj-purple-400: hsl(261, 52%, 60%);
+    --jj-purple-500: hsl(261, 52%, 50%);
+    --jj-purple-600: hsl(261, 52%, 40%);
+    --jj-purple-700: hsl(261, 52%, 30%);
+    --jj-purple-800: hsl(261, 52%, 20%);
+    --jj-purple-850: hsl(261, 52%, 15%);
+    --jj-purple-900: hsl(261, 52%, 10%);
+    /* #endregion purple */
+    /* #region pink */
+    --jj-pink-core: #d63384;
+    --jj-pink-100: hsl(331, 47%, 90%);
+    --jj-pink-150: hsl(331, 47%, 85%);
+    --jj-pink-200: hsl(331, 47%, 80%);
+    --jj-pink-300: hsl(331, 47%, 70%);
+    --jj-pink-400: hsl(331, 47%, 60%);
+    --jj-pink-500: hsl(331, 47%, 50%);
+    --jj-pink-600: hsl(331, 47%, 40%);
+    --jj-pink-700: hsl(331, 47%, 30%);
+    --jj-pink-800: hsl(331, 47%, 20%);
+    --jj-pink-850: hsl(331, 47%, 15%);
+    --jj-pink-900: hsl(331, 47%, 10%);
+    /* #endregion pink */
+    /* #region red */
+    --jj-red-core: #dc3545;
+    --jj-red-100: hsl(355, 70%, 91%);
+    --jj-red-150: hsl(355, 70%, 86%);
+    --jj-red-200: hsl(355, 70%, 81%);
+    --jj-red-300: hsl(355, 70%, 71%);
+    --jj-red-400: hsl(355, 70%, 61%);
+    --jj-red-500: hsl(355, 70%, 51%);
+    --jj-red-600: hsl(355, 70%, 41%);
+    --jj-red-700: hsl(355, 70%, 31%);
+    --jj-red-800: hsl(355, 70%, 21%);
+    --jj-red-850: hsl(355, 70%, 16%);
+    --jj-red-900: hsl(355, 70%, 11%);
+    /* #endregion red */
+    /* #region orange */
+    --jj-orange-core: #fd7e14;
+    --jj-orange-100: hsl(19, 50%, 91%);
+    --jj-orange-150: hsl(19, 50%, 86%);
+    --jj-orange-200: hsl(19, 50%, 81%);
+    --jj-orange-300: hsl(19, 50%, 71%);
+    --jj-orange-400: hsl(19, 50%, 61%);
+    --jj-orange-500: hsl(19, 50%, 51%);
+    --jj-orange-600: hsl(19, 50%, 41%);
+    --jj-orange-700: hsl(19, 50%, 31%);
+    --jj-orange-800: hsl(19, 50%, 21%);
+    --jj-orange-850: hsl(19, 50%, 16%);
+    --jj-orange-900: hsl(19, 50%, 11%);
+    /* #endregion orange */
+    /* #region yellow */
+    --jj-yellow-core: #ffc107;
+    --jj-yellow-100: hsl(46, 70%, 90%);
+    --jj-yellow-150: hsl(46, 70%, 85%);
+    --jj-yellow-200: hsl(46, 70%, 80%);
+    --jj-yellow-300: hsl(46, 70%, 70%);
+    --jj-yellow-400: hsl(46, 70%, 60%);
+    --jj-yellow-500: hsl(46, 70%, 50%);
+    --jj-yellow-600: hsl(46, 70%, 40%);
+    --jj-yellow-700: hsl(46, 70%, 30%);
+    --jj-yellow-800: hsl(46, 70%, 20%);
+    --jj-yellow-850: hsl(46, 70%, 15%);
+    --jj-yellow-900: hsl(46, 70%, 10%);
+    /* #endregion yellow */
+    /* #region green */
+    --jj-green-core: #198754;
+    --jj-green-100: hsl(152, 38%, 95%);
+    --jj-green-150: hsl(152, 38%, 90%);
+    --jj-green-200: hsl(152, 38%, 85%);
+    --jj-green-300: hsl(152, 38%, 75%);
+    --jj-green-400: hsl(152, 38%, 65%);
+    --jj-green-500: hsl(152, 38%, 55%);
+    --jj-green-600: hsl(152, 38%, 45%);
+    --jj-green-700: hsl(152, 38%, 35%);
+    --jj-green-800: hsl(152, 38%, 25%);
+    --jj-green-850: hsl(152, 38%, 20%);
+    --jj-green-900: hsl(152, 38%, 15%);
+    /* #endregion green */
+    /* #region teal */
+    --jj-teal-core: #20c997;
+    --jj-teal-100: hsl(162, 60%, 89%);
+    --jj-teal-150: hsl(162, 60%, 84%);
+    --jj-teal-200: hsl(162, 60%, 79%);
+    --jj-teal-300: hsl(162, 60%, 69%);
+    --jj-teal-400: hsl(162, 60%, 59%);
+    --jj-teal-500: hsl(162, 60%, 49%);
+    --jj-teal-600: hsl(162, 60%, 39%);
+    --jj-teal-700: hsl(162, 60%, 29%);
+    --jj-teal-800: hsl(162, 60%, 19%);
+    --jj-teal-850: hsl(162, 60%, 14%);
+    --jj-teal-900: hsl(162, 60%, 9%);
+    /* #endregion teal */
+    /* #region cyan */
+    --jj-cyan-core: #0dcaf0;
+    --jj-cyan-100: hsl(191, 60%, 90%);
+    --jj-cyan-150: hsl(191, 60%, 85%);
+    --jj-cyan-200: hsl(191, 60%, 80%);
+    --jj-cyan-300: hsl(191, 60%, 70%);
+    --jj-cyan-400: hsl(191, 60%, 60%);
+    --jj-cyan-500: hsl(191, 60%, 50%);
+    --jj-cyan-600: hsl(191, 60%, 40%);
+    --jj-cyan-700: hsl(191, 60%, 30%);
+    --jj-cyan-800: hsl(191, 60%, 20%);
+    --jj-cyan-850: hsl(191, 60%, 15%);
+    --jj-cyan-900: hsl(191, 60%, 10%);
+    /* #endregion cyan */
+    /* #region gray */
+    --jj-gray-core: #adb5bd;
+    --jj-gray-100: hsl(210, 17%, 98%);
+    --jj-gray-150: hsl(210, 17%, 93%);
+    --jj-gray-200: hsl(210, 17%, 88%);
+    --jj-gray-300: hsl(210, 17%, 78%);
+    --jj-gray-400: hsl(210, 17%, 68%);
+    --jj-gray-500: hsl(210, 17%, 58%);
+    --jj-gray-600: hsl(210, 17%, 48%);
+    --jj-gray-700: hsl(210, 17%, 38%);
+    --jj-gray-800: hsl(210, 17%, 28%);
+    --jj-gray-850: hsl(210, 17%, 23%);
+    --jj-gray-900: hsl(210, 17%, 18%);
+    /* #endregion gray */
+}
+
+a {
+    color: var(--jj-theme-500);
+}
+
+    a:hover {
+        color: var(--jj-theme-300);
+    }
+
+.btn-primary {
+    --bs-btn-bg: var(--jj-theme-600);
+    --bs-btn-border-color: var(--jj-theme-600);
+    --bs-btn-hover-bg: var(--jj-theme-700);
+    --bs-btn-hover-border-color: var(--jj-theme-700);
+    --bs-btn-active-bg: var(--jj-theme-800);
+    --bs-btn-active-border-color: var(--jj-theme-800);
+    --bs-btn-disabled-bg: var(--jj-theme-600);
+    --bs-btn-disabled-border-color: var(--jj-theme-600);
+}
+
+.btn-dark {
+    --bs-btn-bg: var(--jj-theme-850);
+    --bs-btn-border-color: var(--jj-theme-850);
+    --bs-btn-hover-bg: var(--jj-theme-800);
+    --bs-btn-hover-border-color: var(--jj-theme-800);
+    --bs-btn-active-bg: var(--jj-theme-700);
+    --bs-btn-active-border-color: var(--jj-theme-700);
+    --bs-btn-disabled-bg: var(--jj-theme-850);
+    --bs-btn-disabled-border-color: var(--jj-theme-850);
+}
+
+.btn-light {
+    --bs-btn-bg: var(--jj-theme-100);
+    --bs-btn-border-color: var(--jj-theme-100);
+    --bs-btn-hover-bg: var(--jj-theme-150);
+    --bs-btn-hover-border-color: var(--jj-theme-150);
+    --bs-btn-active-bg: var(--jj-theme-200);
+    --bs-btn-active-border-color: var(--jj-theme-200);
+    --bs-btn-disabled-bg: var(--jj-theme-100);
+    --bs-btn-disabled-border-color: var(--jj-theme-100);
+}
+
+
+[data-jj-theme="code-magic"] {
+    --jj-theme-core: var(--jj-code-magic-core);
+    --jj-theme-100: var(--jj-code-magic-100);
+    --jj-theme-150: var(--jj-code-magic-150);
+    --jj-theme-200: var(--jj-code-magic-200);
+    --jj-theme-300: var(--jj-code-magic-300);
+    --jj-theme-400: var(--jj-code-magic-400);
+    --jj-theme-500: var(--jj-code-magic-500);
+    --jj-theme-600: var(--jj-code-magic-600);
+    --jj-theme-700: var(--jj-code-magic-700);
+    --jj-theme-800: var(--jj-code-magic-800);
+    --jj-theme-850: var(--jj-code-magic-850);
+    --jj-theme-900: var(--jj-code-magic-900);
+}
+
+[data-jj-theme="blue"] {
+    --jj-theme-core: var(--jj-blue-core);
+    --jj-theme-100: var(--jj-blue-100);
+    --jj-theme-150: var(--jj-blue-150);
+    --jj-theme-200: var(--jj-blue-200);
+    --jj-theme-300: var(--jj-blue-300);
+    --jj-theme-400: var(--jj-blue-400);
+    --jj-theme-500: var(--jj-blue-500);
+    --jj-theme-600: var(--jj-blue-600);
+    --jj-theme-700: var(--jj-blue-700);
+    --jj-theme-800: var(--jj-blue-800);
+    --jj-theme-850: var(--jj-blue-850);
+    --jj-theme-900: var(--jj-blue-900);
+}
+
+[data-jj-theme="indigo"] {
+    --jj-theme-core: var(--jj-indigo-core);
+    --jj-theme-100: var(--jj-indigo-100);
+    --jj-theme-150: var(--jj-indigo-150);
+    --jj-theme-200: var(--jj-indigo-200);
+    --jj-theme-300: var(--jj-indigo-300);
+    --jj-theme-400: var(--jj-indigo-400);
+    --jj-theme-500: var(--jj-indigo-500);
+    --jj-theme-600: var(--jj-indigo-600);
+    --jj-theme-700: var(--jj-indigo-700);
+    --jj-theme-800: var(--jj-indigo-800);
+    --jj-theme-850: var(--jj-indigo-850);
+    --jj-theme-900: var(--jj-indigo-900);
+}
+
+[data-jj-theme="purple"] {
+    --jj-theme-core: var(--jj-purple-core);
+    --jj-theme-100: var(--jj-purple-100);
+    --jj-theme-150: var(--jj-purple-150);
+    --jj-theme-200: var(--jj-purple-200);
+    --jj-theme-300: var(--jj-purple-300);
+    --jj-theme-400: var(--jj-purple-400);
+    --jj-theme-500: var(--jj-purple-500);
+    --jj-theme-600: var(--jj-purple-600);
+    --jj-theme-700: var(--jj-purple-700);
+    --jj-theme-800: var(--jj-purple-800);
+    --jj-theme-850: var(--jj-purple-850);
+    --jj-theme-900: var(--jj-purple-900);
+}
+
+[data-jj-theme="pink"] {
+    --jj-theme-core: var(--jj-pink-core);
+    --jj-theme-100: var(--jj-pink-100);
+    --jj-theme-150: var(--jj-pink-150);
+    --jj-theme-200: var(--jj-pink-200);
+    --jj-theme-300: var(--jj-pink-300);
+    --jj-theme-400: var(--jj-pink-400);
+    --jj-theme-500: var(--jj-pink-500);
+    --jj-theme-600: var(--jj-pink-600);
+    --jj-theme-700: var(--jj-pink-700);
+    --jj-theme-800: var(--jj-pink-800);
+    --jj-theme-850: var(--jj-pink-850);
+    --jj-theme-900: var(--jj-pink-900);
+}
+
+[data-jj-theme="red"] {
+    --jj-theme-core: var(--jj-red-core);
+    --jj-theme-100: var(--jj-red-100);
+    --jj-theme-150: var(--jj-red-150);
+    --jj-theme-200: var(--jj-red-200);
+    --jj-theme-300: var(--jj-red-300);
+    --jj-theme-400: var(--jj-red-400);
+    --jj-theme-500: var(--jj-red-500);
+    --jj-theme-600: var(--jj-red-600);
+    --jj-theme-700: var(--jj-red-700);
+    --jj-theme-800: var(--jj-red-800);
+    --jj-theme-850: var(--jj-red-850);
+    --jj-theme-900: var(--jj-red-900);
+}
+
+[data-jj-theme="orange"] {
+    --jj-theme-core: var(--jj-orange-core);
+    --jj-theme-100: var(--jj-orange-100);
+    --jj-theme-150: var(--jj-orange-150);
+    --jj-theme-200: var(--jj-orange-200);
+    --jj-theme-300: var(--jj-orange-300);
+    --jj-theme-400: var(--jj-orange-400);
+    --jj-theme-500: var(--jj-orange-500);
+    --jj-theme-600: var(--jj-orange-600);
+    --jj-theme-700: var(--jj-orange-700);
+    --jj-theme-800: var(--jj-orange-800);
+    --jj-theme-850: var(--jj-orange-850);
+    --jj-theme-900: var(--jj-orange-900);
+}
+
+[data-jj-theme="yellow"] {
+    --jj-theme-core: var(--jj-yellow-core);
+    --jj-theme-100: var(--jj-yellow-100);
+    --jj-theme-150: var(--jj-yellow-150);
+    --jj-theme-200: var(--jj-yellow-200);
+    --jj-theme-300: var(--jj-yellow-300);
+    --jj-theme-400: var(--jj-yellow-400);
+    --jj-theme-500: var(--jj-yellow-500);
+    --jj-theme-600: var(--jj-yellow-600);
+    --jj-theme-700: var(--jj-yellow-700);
+    --jj-theme-800: var(--jj-yellow-800);
+    --jj-theme-850: var(--jj-yellow-850);
+    --jj-theme-900: var(--jj-yellow-900);
+}
+
+[data-jj-theme="green"] {
+    --jj-theme-core: #198754;
+    --jj-theme-100: hsl(152, 38%, 95%);
+    --jj-theme-150: hsl(152, 38%, 90%);
+    --jj-theme-200: hsl(152, 38%, 85%);
+    --jj-theme-300: hsl(152, 38%, 75%);
+    --jj-theme-400: hsl(152, 38%, 65%);
+    --jj-theme-500: hsl(152, 38%, 55%);
+    --jj-theme-600: hsl(152, 38%, 45%);
+    --jj-theme-700: hsl(152, 38%, 35%);
+    --jj-theme-800: hsl(152, 38%, 25%);
+    --jj-theme-850: hsl(152, 38%, 20%);
+    --jj-theme-900: hsl(152, 38%, 15%);
+}
+
+[data-jj-theme="teal"] {
+    --jj-theme-core: var(--jj-teal-core);
+    --jj-theme-100: var(--jj-teal-100);
+    --jj-theme-150: var(--jj-teal-150);
+    --jj-theme-200: var(--jj-teal-200);
+    --jj-theme-300: var(--jj-teal-300);
+    --jj-theme-400: var(--jj-teal-400);
+    --jj-theme-500: var(--jj-teal-500);
+    --jj-theme-600: var(--jj-teal-600);
+    --jj-theme-700: var(--jj-teal-700);
+    --jj-theme-800: var(--jj-teal-800);
+    --jj-theme-850: var(--jj-teal-850);
+    --jj-theme-900: var(--jj-teal-900);
+}
+
+[data-jj-theme="cyan"] {
+    --jj-theme-core: var(--jj-cyan-core);
+    --jj-theme-100: var(--jj-cyan-100);
+    --jj-theme-150: var(--jj-cyan-150);
+    --jj-theme-200: var(--jj-cyan-200);
+    --jj-theme-300: var(--jj-cyan-300);
+    --jj-theme-400: var(--jj-cyan-400);
+    --jj-theme-500: var(--jj-cyan-500);
+    --jj-theme-600: var(--jj-cyan-600);
+    --jj-theme-700: var(--jj-cyan-700);
+    --jj-theme-800: var(--jj-cyan-800);
+    --jj-theme-850: var(--jj-cyan-850);
+    --jj-theme-900: var(--jj-cyan-900);
+}
+
+[data-jj-theme="gray"] {
+    --jj-theme-core: var(--jj-gray-core);
+    --jj-theme-100: var(--jj-gray-100);
+    --jj-theme-150: var(--jj-gray-150);
+    --jj-theme-200: var(--jj-gray-200);
+    --jj-theme-300: var(--jj-gray-300);
+    --jj-theme-400: var(--jj-gray-400);
+    --jj-theme-500: var(--jj-gray-500);
+    --jj-theme-600: var(--jj-gray-600);
+    --jj-theme-700: var(--jj-gray-700);
+    --jj-theme-800: var(--jj-gray-800);
+    --jj-theme-850: var(--jj-gray-850);
+    --jj-theme-900: var(--jj-gray-900);
+}
